@@ -1,0 +1,47 @@
+Country,Year,Altitude Zone,"Geo Grahical Area (UOM:sq.km(SquareKilometer)), Scaling Factor:1","Very Dense Forest Area (UOM:sq.km(SquareKilometer)), Scaling Factor:1","Moderately Dense Forest (UOM:sq.km(SquareKilometer)), Scaling Factor:1","Open Forest Cover (UOM:sq.km(SquareKilometer)), Scaling Factor:1","Total Forest Cover (UOM:sq.km(SquareKilometer)), Scaling Factor:1","Scrub (UOM:sq.km(SquareKilometer)), Scaling Factor:1","Percentage Of Total Forest Cover (UOM:%(Percentage)), Scaling Factor:1","Percentage Of Geographical Area (UOM:%(Percentage)), Scaling Factor:1"
+India,"Calendar Year (Jan - Dec), 2023",0-500,2328746.19,42579.40,153000.85,189199.59,384779.84,53.79,16.52,24789.43
+India,"Calendar Year (Jan - Dec), 2023",500-1000,541650.58,26068.45,93446.80,77166.63,196681.88,27.49,36.31,14692.05
+India,"Calendar Year (Jan - Dec), 2023",1000-2000,117157.28,15451.03,34787.77,24346.80,74585.60,10.43,63.66,2407.03
+India,"Calendar Year (Jan - Dec), 2023",2000-3000,56464.63,14544.72,17688.81,7629.42,39862.95,5.57,70.60,278.18
+India,"Calendar Year (Jan - Dec), 2023",3000-4000,59376.05,3570.27,7893.51,5914.78,17378.56,2.43,29.27,839.37
+India,"Calendar Year (Jan - Dec), 2023",Above 4000,184074.15,288.33,855.54,909.91,2053.78,0.29,1.12,616.58
+India,"Calendar Year (Jan - Dec), 2021",0-500,2329321,39456,151917,190571,381944,27568,53.52,16.4
+India,"Calendar Year (Jan - Dec), 2021",500-1000,541747,25956,94259,77747,197962,14836,27.73,36.54
+India,"Calendar Year (Jan - Dec), 2021",1000-2000,117835,15743,34599,24919,75261,2498,10.54,63.87
+India,"Calendar Year (Jan - Dec), 2021",2000-3000,56891,15241,18500,7162,40903,370,5.73,71.9
+India,"Calendar Year (Jan - Dec), 2021",3000-4000,59298,3356,7458,6304,17118,823,2.4,28.87
+India,"Calendar Year (Jan - Dec), 2021",Above 4000,182377,27,157,417,601,444,0.08,0.33
+India,"Calendar Year (Jan - Dec), 2019",0-500,2329321,39227,151466,188720,379413,28275,53.27,16.29
+India,"Calendar Year (Jan - Dec), 2019",500-1000,541747,25523,95563,77597,198683,14560,27.89,36.67
+India,"Calendar Year (Jan - Dec), 2019",1000-2000,117835,15579,35135,24913,75627,2336,10.62,64.18
+India,"Calendar Year (Jan - Dec), 2019",2000-3000,56891,15339,18414,6885,40638,327,5.71,71.43
+India,"Calendar Year (Jan - Dec), 2019",3000-4000,59298,3556,7633,5850,17039,510,2.39,28.73
+India,"Calendar Year (Jan - Dec), 2019",Above 4000,182377,54,261,534,849,289,0.12,0.47
+India,"Calendar Year (Jan - Dec), 2017",0-500,2329321,39049,150794,185146,374989,,52.94,16.1
+India,"Calendar Year (Jan - Dec), 2017",500-1000,541747,25493,95178,77787,198458,,28.02,36.63
+India,"Calendar Year (Jan - Dec), 2017",1000-2000,117835,15267,35979,25056,76302,,10.77,64.75
+India,"Calendar Year (Jan - Dec), 2017",2000-3000,56891,14740,18569,7218,40527,,5.72,71.24
+India,"Calendar Year (Jan - Dec), 2017",3000-4000,62405,3555,7554,6100,17209,,2.43,27.58
+India,"Calendar Year (Jan - Dec), 2017",Above 4000,179270,54,244,490,788,,0.11,0.44
+India,"Calendar Year (Jan - Dec), 2015",0-500,,31892,154428,182024,368344,,52.5,16.27
+India,"Calendar Year (Jan - Dec), 2015",500-1000,,21745,97171,79459,198375,,28.27,32.75
+India,"Calendar Year (Jan - Dec), 2015",1000-2000,,14867,36536,24971,76374,,10.88,65.38
+India,"Calendar Year (Jan - Dec), 2015",2000-3000,,14011,19013,7417,40441,,5.76,70.37
+India,"Calendar Year (Jan - Dec), 2015",3000-4000,,3353,7934,5962,17249,,2.46,28.36
+India,"Calendar Year (Jan - Dec), 2015",Above 4000,,36,292,562,890,,0.13,0.49
+India,"Calendar Year (Jan - Dec), 2013",0-500,,29212,156552,180238,366002,,52.44,16.17
+India,"Calendar Year (Jan - Dec), 2013",500-1000,,21724,97324,77344,196392,,28.14,32.42
+India,"Calendar Year (Jan - Dec), 2013",1000-2000,,14787,37140,24556,76483,,10.96,65.48
+India,"Calendar Year (Jan - Dec), 2013",2000-3000,,14306,19288,7126,40720,,5.83,70.86
+India,"Calendar Year (Jan - Dec), 2013",3000-4000,,3432,8139,5778,17349,,2.49,7.17
+India,"Calendar Year (Jan - Dec), 2013",Above 4000,,41,302,609,952,,0.14,0.39
+India,"Calendar Year (Jan - Dec), 2011",0-500,,29138,156877,171345,357360,,51.64,15.57
+India,"Calendar Year (Jan - Dec), 2011",500-1000,,21667,98472,78156,198295,,28.65,33.85
+India,"Calendar Year (Jan - Dec), 2011",1000-2000,,14609,37266,24559,76434,,11.04,72.42
+India,"Calendar Year (Jan - Dec), 2011",2000-3000,,14275,19231,7141,40647,,5.87,66.33
+India,"Calendar Year (Jan - Dec), 2011",Above 3000,,3782,8890,6619,19291,,2.79,8.04
+India,"Calendar Year (Jan - Dec), 2009",0-500,,29600,156702,172101,358403,,,15.62
+India,"Calendar Year (Jan - Dec), 2009",500-1000,,21522,97124,78057,196703,,,33.58
+India,"Calendar Year (Jan - Dec), 2009",1000-2000,,14492,37049,24647,76188,,,72.19
+India,"Calendar Year (Jan - Dec), 2009",2000-3000,,14154,19313,7001,40468,,,66.04
+India,"Calendar Year (Jan - Dec), 2009",Above 3000,,3742,8824,6571,19137,,,7.98
